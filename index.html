@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interaction Design Analysis</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Electrolize&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id = "map-screen"></div>
+      <header>
+        <button id = "info">INFO</button>
+        <h1 id="header">HOLLOW KNIGHT MUSIC MAP</h1>
+        <button id = "settings">SETTINGS</button>
+      </header>
+
+      <div class="container" id="container">
+        <svg id="map-overlay" viewBox="0 0 800 600"></svg>
+      </div>
+      <footer>
+        <button id = "random">RANDOM BOSS</button>
+        <h2 id="footer">Created by James Warlond</h2>
+        <button id = "music-list">MUSIC LIST</button>
+      </footer>
+    </div>
+
+    <div id="music-list-screen" class="hidden">
+      <div class="music-list-menu">
+        <h1>MUSIC LIST</h1>
+        <hr class="menu-line" />
+        <div>
+        <div class = "dumb-box">
+        <div class = "music-side-1">
+        <ul class="menu-list">
+          <h1>AREAS</h1>
+            <button id = "song-select" data-src="01.mp3">ENTER HALLOWNEST</button>
+            <button id = "song-select" data-src="02.mp3">DIRTMOUTH</button>
+            <button id = "song-select" data-src="03.mp3">FORGOTTEN CROSSROADS</button>
+            <button id = "song-select" data-src="04.mp3">GREENPATH</button>
+            <button id = "song-select" data-src="05.mp3">CITY OF TEARS</button>
+            <button id = "song-select" data-src="06.mp3">CRYSTAL PEAK</button>
+            <button id = "song-select" data-src="07.mp3">FUNGAL WASTES</button>
+            <button id = "song-select" data-src="08.mp3">FOG CANYON</button>
+            <button id = "song-select" data-src="09.mp3">RESTING GROUNDS</button>
+            <button id = "song-select" data-src="10.mp3">ROYAL WATERWAYS</button>
+            <button id = "song-select" data-src="11.mp3">QUEEN'S GARDENS</button>
+            <button id = "song-select" data-src="12.mp3">KINGDOM'S EDGE</button>
+            <button id = "song-select" data-src="13.mp3">WHITE PALACE</button>
+            <button id = "song-select" data-src="14.mp3">THE HIVE</button>
+            <button id = "song-select" data-src="15.mp3">DEEPNEST</button>
+            <button id = "song-select" data-src="16.mp3">COLOSSEUM OF FOOLS</button>
+        </ul>
+        </div>
+        <div class = "music-side-2">
+          <ul class="menu-list">
+            <h1>BOSSES</h1>
+            <button id = "song-select" data-src="17.mp3">FALSE KNIGHT</button>
+            <button id = "song-select" data-src="18.mp3">HORNET</button>
+            <button id = "song-select" data-src="19.mp3">DUNG DEFENDER</button>
+            <button id = "song-select" data-src="20.mp3">MANTIS LORDS</button>
+            <button id = "song-select" data-src="21.mp3">BROKEN VESSEL</button>
+            <button id = "song-select" data-src="22.mp3">NOSK</button>
+            <button id = "song-select" data-src="23.mp3">SEALED VESSEL</button>
+            <button id = "song-select" data-src="24.mp3">NIGHTMARE KING</button>
+          </div>
+        </div>
+        <button id = "random-select">RANDOM</button>
+        </div>
+        <button id="back-to-map">BACK</button>
+      </div>
+    </div>
+
+    <div id="settings-screen" class="hidden">
+      <div class="settings-list-menu">
+        <h1>SETTINGS</h1>
+        <hr class="menu-line" />
+        <div class = "dumb-box">
+        <ul class="settings-list">
+            <button id = "ambient">TOGGLE AMBIENT NATURE SOUNDS</button>
+            <button id = "ambient2">TOGGLE AMBIENT WATER SOUNDS</button>
+            <button id = "disable">DISABLE AMBIENT SOUNDS</button>
+            <p>VOLUME ADJUST</p>
+            <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+            <p>SPEED ADJUST</p>
+            <input type="range" id="speedSlider" min="0" max="2" step="0.01" value="1">
+            <button id = "song-pause">PAUSE SONG</button>
+            <button id = "dot-remove">REMOVE BOSS DOTS</button>
+        </ul>
+        </div>
+        <button id="back-to-map-2">BACK</button>
+      </div>
+    </div>
+
+    <div id="info-screen" class="hidden">
+      <div class="info-list-menu">
+        <h1>INFO</h1>
+        <hr class="menu-line" />
+        <ul class="info-list">
+            <p>WELCOME TO MY HOLLOW KNIGHT MUSIC MAP!</p>
+            <p>DUE TO COPYRIGHT, I HAD TO REPLACE BOTH THE MAP AND MUSIC WITH NON-COPYRIGHTED MATERIAL</p>
+            <p>-</p>
+            <p>TO USE THIS WEBSITE, CLICK ANY AREA ON THE MAP TO PLAY A SONG FROM THE GAME, HOLLOW KNIGHT, BY TEAM CHERRY!</p>
+            <p>IF YOU WOULD LIKE TO CHANGE CERTAIN ASPECTS OF THE MUSIC, CLICK THE SETTINGS BUTTON</p>
+            <p>IF YOU WOULD LIKE TO GO TO A RANDOM AREA ON THE MAP, CLICK THE RANDOM BUTTON</p>
+            <p>IF YOU WOULD LIKE TO PLAY A SPECIFIC SONG IN THE GAME, CLICK THE MUSIC LIST BUTTON</p>
+            <p>-</p>
+            <p>CREDITS</p>
+            <P>ORIGINAL GAME BY TEAM CHERRY WITH MUSIC BY CHRISTOPHER LARKIN</P>
+            <p>MUSIC TAKEN FROM FESLIYAN STUDIOS & PIXABAY</p>
+        </ul>
+        <button id="back-to-map-3">BACK</button>
+      </div>
+    </div>
+
+    <audio id="my-audio"></audio>
+    <audio id = "my-audio-ambient"></audio>
+    <audio id = "my-audio-ambient-2"></audio>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
